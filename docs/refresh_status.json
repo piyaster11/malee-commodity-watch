@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-18 11:58",
+ "run_bangkok": "2026-12-18 12:02",
  "updated": [
   "alerts",
   "alum",
@@ -9,10 +9,8 @@
   "brent",
   "brlusd",
   "carton_idx",
-  "cassava",
   "citric_ppi",
   "cnythb",
-  "coco",
   "cwc",
   "diesel",
   "eurthb",
@@ -41,14 +39,12 @@
   "pear",
   "pet_bottles",
   "phpthb",
-  "pine",
   "pjc",
   "pp_resin",
   "pulp_ppi",
   "pvc_film",
   "resin_ppi",
   "rgrape",
-  "smp_gdt",
   "smp_ppi",
   "sugar",
   "tin",
@@ -63,17 +59,22 @@
   "wp_pp",
   "wp_ubc"
  ],
- "kept": {},
+ "kept": {
+  "pine": "OAE fetch failed",
+  "coco": "OAE fetch failed",
+  "cassava": "OAE fetch failed",
+  "smp_gdt": "EU MMO fetch failed"
+ },
  "log": [
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 127.8 (13 closes to 17 Dec 2026); latest close 120.4 on 17 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.78 (13 closes to 17 Dec 2026); latest close 17.86 on 17 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "brent",
@@ -83,17 +84,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "Nov 2026 EIA avg 95.66; Dec 2026 month-to-date EIA avg 93.78 (11 days to 15 Dec 2026); latest ICE Brent close 89.3 on 18 Dec 2026"
+   "detail": "latest ICE Brent close 89.4 on 18 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 41,509.62 (13 days to 17 Dec 2026); latest 41,290 on 17 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 2,950.54 (13 days to 17 Dec 2026); latest 2,872 on 17 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "fx",
@@ -103,62 +104,62 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "Nov 2026 avg 33.811; Dec 2026 month-to-date avg 33.942 (to 17 Dec 2026); latest 34.04 on 17 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "Nov 2026 avg 37.405; Dec 2026 month-to-date avg 36.698 (to 17 Dec 2026); latest full month Nov 2026 37.405"
+   "detail": "checked, no change"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "Nov 2026 avg 5.0715; Dec 2026 month-to-date avg 5.0818 (to 17 Dec 2026); latest full month Nov 2026 5.0715"
+   "detail": "checked, no change"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "Nov 2026 avg 21.264; Dec 2026 month-to-date avg 21.068 (to 17 Dec 2026); latest full month Nov 2026 21.264"
+   "detail": "checked, no change"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "Nov 2026 avg 22.938; Dec 2026 month-to-date avg 22.22 (to 17 Dec 2026); latest full month Nov 2026 22.938"
+   "detail": "checked, no change"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "Nov 2026 avg 18.719; Dec 2026 month-to-date avg 18.293 (to 17 Dec 2026); latest full month Nov 2026 18.719"
+   "detail": "checked, no change"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "Nov 2026 avg 5.667; Dec 2026 month-to-date avg 5.699 (to 17 Dec 2026); latest full month Nov 2026 5.667"
+   "detail": "checked, no change"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "Nov 2026 avg 0.3613; Dec 2026 month-to-date avg 0.3668 (to 17 Dec 2026); latest full month Nov 2026 0.3613"
+   "detail": "checked, no change"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "Nov 2026 avg 8.264; Dec 2026 month-to-date avg 8.152 (to 17 Dec 2026); latest full month Nov 2026 8.264"
+   "detail": "checked, no change"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 1.845 (to 17 Dec 2026)"
+   "detail": "checked, no change"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.5298 (to 17 Dec 2026)"
+   "detail": "checked, no change"
   },
   {
    "series": "wmp",
    "status": "updated",
-   "detail": "Dec 2026 avg 3,799 (2 events); latest event 418 WMP 3,743"
+   "detail": "checked, no change"
   },
   {
    "series": "smp_ppi",
@@ -168,7 +169,7 @@
   {
    "series": "smp_ppi",
    "status": "updated",
-   "detail": "Nov 2026 230.011; latest Nov 2026 230.011; 2 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "citric_ppi",
@@ -178,7 +179,7 @@
   {
    "series": "citric_ppi",
    "status": "updated",
-   "detail": "Nov 2026 256.824; latest Nov 2026 256.824; 3 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "resin_ppi",
@@ -188,7 +189,7 @@
   {
    "series": "resin_ppi",
    "status": "updated",
-   "detail": "Nov 2026 290.373; latest Nov 2026 290.373; 2 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "pe_film",
@@ -198,7 +199,7 @@
   {
    "series": "pe_film",
    "status": "updated",
-   "detail": "Nov 2026 144.076; latest Nov 2026 144.076; 4 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "pet_bottles",
@@ -208,7 +209,7 @@
   {
    "series": "pet_bottles",
    "status": "updated",
-   "detail": "Nov 2026 181.299; latest Nov 2026 181.299; 3 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "pvc_film",
@@ -218,7 +219,7 @@
   {
    "series": "pvc_film",
    "status": "updated",
-   "detail": "Nov 2026 193.637; latest Nov 2026 193.637"
+   "detail": "checked, no change"
   },
   {
    "series": "kraft_board",
@@ -228,7 +229,7 @@
   {
    "series": "kraft_board",
    "status": "updated",
-   "detail": "Nov 2026 398.438; latest Nov 2026 398.438; 2 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "paperboard",
@@ -238,7 +239,7 @@
   {
    "series": "paperboard",
    "status": "updated",
-   "detail": "Nov 2026 410.271; latest Nov 2026 410.271; 4 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "occ_ppi",
@@ -248,7 +249,7 @@
   {
    "series": "occ_ppi",
    "status": "updated",
-   "detail": "Nov 2026 92.197; latest Nov 2026 92.197"
+   "detail": "checked, no change"
   },
   {
    "series": "pulp_ppi",
@@ -258,7 +259,7 @@
   {
    "series": "pulp_ppi",
    "status": "updated",
-   "detail": "Nov 2026 156.582; latest Nov 2026 156.582"
+   "detail": "checked, no change"
   },
   {
    "series": "freight",
@@ -268,172 +269,167 @@
   {
    "series": "freight",
    "status": "updated",
-   "detail": "Nov 2026 587.672; latest Nov 2026 587.672; 1 earlier months revised by BLS"
+   "detail": "checked, no change"
   },
   {
    "series": "carton_idx",
    "status": "updated",
-   "detail": "Sep 2026 109.84; Oct 2026 110.82; Nov 2026 112.36"
+   "detail": "checked, no change"
   },
   {
    "series": "apple",
    "status": "updated",
-   "detail": "Oct 2026 1.494; latest Oct 2026; 1 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "pjc",
    "status": "updated",
-   "detail": "Oct 2026 2.894; latest Oct 2026; 3 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "rgrape",
    "status": "updated",
-   "detail": "Oct 2026 2.602; latest Oct 2026; 2 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "wgrape",
    "status": "updated",
-   "detail": "Oct 2026 2.602; latest Oct 2026; 2 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "pear",
    "status": "updated",
-   "detail": "Oct 2026 1.378; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "mango",
    "status": "updated",
-   "detail": "Oct 2026 0.822; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "cwc",
    "status": "updated",
-   "detail": "Oct 2026 1.151; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "mpc",
    "status": "updated",
-   "detail": "Oct 2026 2.904; latest Oct 2026; 1 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "lactose",
    "status": "updated",
-   "detail": "Oct 2026 2.227; latest Oct 2026; 2 earlier months revised by Eurostat"
+   "detail": "checked, no change"
   },
   {
    "series": "ascorbic",
    "status": "updated",
-   "detail": "Oct 2026 2.249; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "nascorbate",
    "status": "updated",
-   "detail": "Oct 2026 2.249; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "pp_resin",
    "status": "updated",
-   "detail": "Oct 2026 1.286; latest Oct 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "pine",
-   "status": "updated",
-   "detail": "Nov 2026 official monthly 8.78; latest Nov 2026 8.78"
+   "status": "kept",
+   "detail": "OAE/NABC fetch failed: fetch failed https://agriapi.nabc.go.th/api/monthly-prices/product?product_name=%E0%B8%AA%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B0%E0%B8%A3%E0%B8%94%E0%B9%82%E0%B8%A3%E0%B8%87%E0%B8%87%E0%B8%B2%E0%B8%99&page=1: curl rc=0 http=403 b''"
   },
   {
    "series": "coco",
-   "status": "updated",
-   "detail": "Nov 2026 official monthly 12.0; latest Nov 2026 12.0"
+   "status": "kept",
+   "detail": "OAE/NABC fetch failed: fetch failed https://agriapi.nabc.go.th/api/monthly-prices/product?product_name=%E0%B8%A1%E0%B8%B0%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7%E0%B9%81%E0%B8%AB%E0%B9%89%E0%B8%87+%E0%B9%83%E0%B8%AB%E0%B8%8D%E0%B9%88&page=1: curl rc=0 http=403 b''"
   },
   {
    "series": "cassava",
-   "status": "updated",
-   "detail": "Nov 2026 official monthly 6.49; latest Nov 2026 6.49"
+   "status": "kept",
+   "detail": "OAE/NABC fetch failed: agriapi.nabc.go.th skipped after repeated failures in this run"
   },
   {
    "series": "diesel",
    "status": "updated (monthly table)",
-   "detail": "Oct 2026 42.84; Nov 2026 40.77"
+   "detail": "checked, no change"
   },
   {
    "series": "lpg",
    "status": "updated (monthly table)",
-   "detail": "Oct 2026 25.87; Nov 2026 25.87; latest Nov 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "foa",
    "status": "updated (monthly table)",
-   "detail": "Oct 2026 30.61; Nov 2026 25.34; latest Nov 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 18 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "ngv",
    "status": "updated",
-   "detail": "Nov 2026 21.0; latest Nov 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "lng",
    "status": "updated",
-   "detail": "Oct 2026 16.2; Nov 2026 16.66; latest Nov 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "smp_gdt",
-   "status": "updated",
-   "detail": "Nov 2026 avg 3.546 (5 weeks); Dec 2026 month-to-date avg 3.64 (2 weeks); latest week to 13 Dec 2026 3.62"
+   "status": "kept",
+   "detail": "EU dairy prices PDF fetch failed: [Errno 2] No such file or directory: 'pdftotext'"
   },
   {
    "series": "wp_ccA",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 3.9"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_milk",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 5.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pet",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 9.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_can",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 4.7"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_ubc",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 60.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pe",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 14.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pp",
    "status": "updated",
-   "detail": "latest list 14 Dec 2026: 15.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wongpanit",
    "status": "updated",
-   "detail": "Clear PET bottles, No.1 (ขวดน้: 8.50 -> 9.00"
-  },
-  {
-   "series": "news",
-   "status": "note",
-   "detail": "Google News query failed (Sugar): fetch failed https://news.google.com/rss/search?q=raw+sugar+price+ICE+when%3A10d&hl=en-US&gl=US&ceid=US%3Aen: curl rc=0 http=429 b''"
+   "detail": "checked list of 14 Dec 2026, no change"
   },
   {
    "series": "news",
    "status": "updated",
-   "detail": "12 headlines, 8 Dec 2026 to 18 Dec 2026"
+   "detail": "15 headlines, 5 Dec 2026 to 18 Dec 2026"
   },
   {
    "series": "oni",
