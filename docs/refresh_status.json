@@ -1,0 +1,454 @@
+{
+ "run_bangkok": "2026-12-18 11:58",
+ "updated": [
+  "alerts",
+  "alum",
+  "apple",
+  "ascorbic",
+  "audthb",
+  "brent",
+  "brlusd",
+  "carton_idx",
+  "cassava",
+  "citric_ppi",
+  "cnythb",
+  "coco",
+  "cwc",
+  "diesel",
+  "eurthb",
+  "foa",
+  "freight",
+  "fx",
+  "idrthb",
+  "inrthb",
+  "jpythb",
+  "kraft_board",
+  "lactose",
+  "lng",
+  "lpg",
+  "mango",
+  "mpc",
+  "myrthb",
+  "nascorbate",
+  "news",
+  "ngv",
+  "nzdthb",
+  "occ_ppi",
+  "oni",
+  "orange",
+  "paperboard",
+  "pe_film",
+  "pear",
+  "pet_bottles",
+  "phpthb",
+  "pine",
+  "pjc",
+  "pp_resin",
+  "pulp_ppi",
+  "pvc_film",
+  "resin_ppi",
+  "rgrape",
+  "smp_gdt",
+  "smp_ppi",
+  "sugar",
+  "tin",
+  "wgrape",
+  "wmp",
+  "wongpanit",
+  "wp_can",
+  "wp_ccA",
+  "wp_milk",
+  "wp_pe",
+  "wp_pet",
+  "wp_pp",
+  "wp_ubc"
+ ],
+ "kept": {},
+ "log": [
+  {
+   "series": "orange",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 127.8 (13 closes to 17 Dec 2026); latest close 120.4 on 17 Dec 2026"
+  },
+  {
+   "series": "sugar",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 17.78 (13 closes to 17 Dec 2026); latest close 17.86 on 17 Dec 2026"
+  },
+  {
+   "series": "brent",
+   "status": "note",
+   "detail": "FRED DCOILBRENTEU unavailable (fetch failed https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU: curl rc=28 http=000 b'curl: (28) Operation timed out after 26002 milliseconds with 0 bytes received\\n'); used EIA RBRTE daily file instead"
+  },
+  {
+   "series": "brent",
+   "status": "updated",
+   "detail": "Nov 2026 EIA avg 95.66; Dec 2026 month-to-date EIA avg 93.78 (11 days to 15 Dec 2026); latest ICE Brent close 89.3 on 18 Dec 2026"
+  },
+  {
+   "series": "tin",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 41,509.62 (13 days to 17 Dec 2026); latest 41,290 on 17 Dec 2026"
+  },
+  {
+   "series": "alum",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 2,950.54 (13 days to 17 Dec 2026); latest 2,872 on 17 Dec 2026"
+  },
+  {
+   "series": "fx",
+   "status": "note",
+   "detail": "FRED H.10 unavailable (fetch failed https://fred.stlouisfed.org/graph/fredgraph.csv?id=DEXTHUS: curl rc=28 http=000 b'curl: (28) Operation timed out after 26002 milliseconds with 0 bytes received\\n'); using ECB euro reference rates crossed through the US dollar instead"
+  },
+  {
+   "series": "fx",
+   "status": "updated",
+   "detail": "Nov 2026 avg 33.811; Dec 2026 month-to-date avg 33.942 (to 17 Dec 2026); latest 34.04 on 17 Dec 2026"
+  },
+  {
+   "series": "eurthb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 37.405; Dec 2026 month-to-date avg 36.698 (to 17 Dec 2026); latest full month Nov 2026 37.405"
+  },
+  {
+   "series": "cnythb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 5.0715; Dec 2026 month-to-date avg 5.0818 (to 17 Dec 2026); latest full month Nov 2026 5.0715"
+  },
+  {
+   "series": "jpythb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 21.264; Dec 2026 month-to-date avg 21.068 (to 17 Dec 2026); latest full month Nov 2026 21.264"
+  },
+  {
+   "series": "audthb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 22.938; Dec 2026 month-to-date avg 22.22 (to 17 Dec 2026); latest full month Nov 2026 22.938"
+  },
+  {
+   "series": "nzdthb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 18.719; Dec 2026 month-to-date avg 18.293 (to 17 Dec 2026); latest full month Nov 2026 18.719"
+  },
+  {
+   "series": "brlusd",
+   "status": "updated",
+   "detail": "Nov 2026 avg 5.667; Dec 2026 month-to-date avg 5.699 (to 17 Dec 2026); latest full month Nov 2026 5.667"
+  },
+  {
+   "series": "inrthb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 0.3613; Dec 2026 month-to-date avg 0.3668 (to 17 Dec 2026); latest full month Nov 2026 0.3613"
+  },
+  {
+   "series": "myrthb",
+   "status": "updated",
+   "detail": "Nov 2026 avg 8.264; Dec 2026 month-to-date avg 8.152 (to 17 Dec 2026); latest full month Nov 2026 8.264"
+  },
+  {
+   "series": "idrthb",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 1.845 (to 17 Dec 2026)"
+  },
+  {
+   "series": "phpthb",
+   "status": "updated",
+   "detail": "Dec 2026 month-to-date avg 0.5298 (to 17 Dec 2026)"
+  },
+  {
+   "series": "wmp",
+   "status": "updated",
+   "detail": "Dec 2026 avg 3,799 (2 events); latest event 418 WMP 3,743"
+  },
+  {
+   "series": "smp_ppi",
+   "status": "note",
+   "detail": "FRED PCU311514311514 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "smp_ppi",
+   "status": "updated",
+   "detail": "Nov 2026 230.011; latest Nov 2026 230.011; 2 earlier months revised by BLS"
+  },
+  {
+   "series": "citric_ppi",
+   "status": "note",
+   "detail": "FRED PCU325199325199 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "citric_ppi",
+   "status": "updated",
+   "detail": "Nov 2026 256.824; latest Nov 2026 256.824; 3 earlier months revised by BLS"
+  },
+  {
+   "series": "resin_ppi",
+   "status": "note",
+   "detail": "FRED WPU0662 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "resin_ppi",
+   "status": "updated",
+   "detail": "Nov 2026 290.373; latest Nov 2026 290.373; 2 earlier months revised by BLS"
+  },
+  {
+   "series": "pe_film",
+   "status": "note",
+   "detail": "FRED WPU072205011 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "pe_film",
+   "status": "updated",
+   "detail": "Nov 2026 144.076; latest Nov 2026 144.076; 4 earlier months revised by BLS"
+  },
+  {
+   "series": "pet_bottles",
+   "status": "note",
+   "detail": "FRED PCU326160326160 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "pet_bottles",
+   "status": "updated",
+   "detail": "Nov 2026 181.299; latest Nov 2026 181.299; 3 earlier months revised by BLS"
+  },
+  {
+   "series": "pvc_film",
+   "status": "note",
+   "detail": "FRED WPU072205013 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "pvc_film",
+   "status": "updated",
+   "detail": "Nov 2026 193.637; latest Nov 2026 193.637"
+  },
+  {
+   "series": "kraft_board",
+   "status": "note",
+   "detail": "FRED WPU091405 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "kraft_board",
+   "status": "updated",
+   "detail": "Nov 2026 398.438; latest Nov 2026 398.438; 2 earlier months revised by BLS"
+  },
+  {
+   "series": "paperboard",
+   "status": "note",
+   "detail": "FRED WPU091411 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "paperboard",
+   "status": "updated",
+   "detail": "Nov 2026 410.271; latest Nov 2026 410.271; 4 earlier months revised by BLS"
+  },
+  {
+   "series": "occ_ppi",
+   "status": "note",
+   "detail": "FRED WPU09120325 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "occ_ppi",
+   "status": "updated",
+   "detail": "Nov 2026 92.197; latest Nov 2026 92.197"
+  },
+  {
+   "series": "pulp_ppi",
+   "status": "note",
+   "detail": "FRED WPU09110501 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "pulp_ppi",
+   "status": "updated",
+   "detail": "Nov 2026 156.582; latest Nov 2026 156.582"
+  },
+  {
+   "series": "freight",
+   "status": "note",
+   "detail": "FRED PCU483111483111 unavailable; used the same series from the BLS API"
+  },
+  {
+   "series": "freight",
+   "status": "updated",
+   "detail": "Nov 2026 587.672; latest Nov 2026 587.672; 1 earlier months revised by BLS"
+  },
+  {
+   "series": "carton_idx",
+   "status": "updated",
+   "detail": "Sep 2026 109.84; Oct 2026 110.82; Nov 2026 112.36"
+  },
+  {
+   "series": "apple",
+   "status": "updated",
+   "detail": "Oct 2026 1.494; latest Oct 2026; 1 earlier months revised by Eurostat"
+  },
+  {
+   "series": "pjc",
+   "status": "updated",
+   "detail": "Oct 2026 2.894; latest Oct 2026; 3 earlier months revised by Eurostat"
+  },
+  {
+   "series": "rgrape",
+   "status": "updated",
+   "detail": "Oct 2026 2.602; latest Oct 2026; 2 earlier months revised by Eurostat"
+  },
+  {
+   "series": "wgrape",
+   "status": "updated",
+   "detail": "Oct 2026 2.602; latest Oct 2026; 2 earlier months revised by Eurostat"
+  },
+  {
+   "series": "pear",
+   "status": "updated",
+   "detail": "Oct 2026 1.378; latest Oct 2026"
+  },
+  {
+   "series": "mango",
+   "status": "updated",
+   "detail": "Oct 2026 0.822; latest Oct 2026"
+  },
+  {
+   "series": "cwc",
+   "status": "updated",
+   "detail": "Oct 2026 1.151; latest Oct 2026"
+  },
+  {
+   "series": "mpc",
+   "status": "updated",
+   "detail": "Oct 2026 2.904; latest Oct 2026; 1 earlier months revised by Eurostat"
+  },
+  {
+   "series": "lactose",
+   "status": "updated",
+   "detail": "Oct 2026 2.227; latest Oct 2026; 2 earlier months revised by Eurostat"
+  },
+  {
+   "series": "ascorbic",
+   "status": "updated",
+   "detail": "Oct 2026 2.249; latest Oct 2026"
+  },
+  {
+   "series": "nascorbate",
+   "status": "updated",
+   "detail": "Oct 2026 2.249; latest Oct 2026"
+  },
+  {
+   "series": "pp_resin",
+   "status": "updated",
+   "detail": "Oct 2026 1.286; latest Oct 2026"
+  },
+  {
+   "series": "pine",
+   "status": "updated",
+   "detail": "Nov 2026 official monthly 8.78; latest Nov 2026 8.78"
+  },
+  {
+   "series": "coco",
+   "status": "updated",
+   "detail": "Nov 2026 official monthly 12.0; latest Nov 2026 12.0"
+  },
+  {
+   "series": "cassava",
+   "status": "updated",
+   "detail": "Nov 2026 official monthly 6.49; latest Nov 2026 6.49"
+  },
+  {
+   "series": "diesel",
+   "status": "updated (monthly table)",
+   "detail": "Oct 2026 42.84; Nov 2026 40.77"
+  },
+  {
+   "series": "lpg",
+   "status": "updated (monthly table)",
+   "detail": "Oct 2026 25.87; Nov 2026 25.87; latest Nov 2026"
+  },
+  {
+   "series": "foa",
+   "status": "updated (monthly table)",
+   "detail": "Oct 2026 30.61; Nov 2026 25.34; latest Nov 2026"
+  },
+  {
+   "series": "diesel",
+   "status": "updated (latest)",
+   "detail": "retail diesel 38.64 on 18 Dec 2026"
+  },
+  {
+   "series": "ngv",
+   "status": "updated",
+   "detail": "Nov 2026 21.0; latest Nov 2026"
+  },
+  {
+   "series": "lng",
+   "status": "updated",
+   "detail": "Oct 2026 16.2; Nov 2026 16.66; latest Nov 2026"
+  },
+  {
+   "series": "smp_gdt",
+   "status": "updated",
+   "detail": "Nov 2026 avg 3.546 (5 weeks); Dec 2026 month-to-date avg 3.64 (2 weeks); latest week to 13 Dec 2026 3.62"
+  },
+  {
+   "series": "wp_ccA",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 3.9"
+  },
+  {
+   "series": "wp_milk",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 5.0"
+  },
+  {
+   "series": "wp_pet",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 9.0"
+  },
+  {
+   "series": "wp_can",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 4.7"
+  },
+  {
+   "series": "wp_ubc",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 60.0"
+  },
+  {
+   "series": "wp_pe",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 14.0"
+  },
+  {
+   "series": "wp_pp",
+   "status": "updated",
+   "detail": "latest list 14 Dec 2026: 15.0"
+  },
+  {
+   "series": "wongpanit",
+   "status": "updated",
+   "detail": "Clear PET bottles, No.1 (ขวดน้: 8.50 -> 9.00"
+  },
+  {
+   "series": "news",
+   "status": "note",
+   "detail": "Google News query failed (Sugar): fetch failed https://news.google.com/rss/search?q=raw+sugar+price+ICE+when%3A10d&hl=en-US&gl=US&ceid=US%3Aen: curl rc=0 http=429 b''"
+  },
+  {
+   "series": "news",
+   "status": "updated",
+   "detail": "12 headlines, 8 Dec 2026 to 18 Dec 2026"
+  },
+  {
+   "series": "oni",
+   "status": "updated",
+   "detail": "latest ONI SON 2026: +2.73°C"
+  },
+  {
+   "series": "alerts",
+   "status": "updated",
+   "detail": "10 rule-based alerts: Clear PET bottles, No.1 — Wongpanit buy-in price: +7.1% in 1 month, +87.5% in 12 months; PP plastic — Wongpanit buy-in price: +11.1% in 1 month, +87.5% in 12 months; Fuel oil A (น้ำมันเตา A, fuel oil 600 2%S) — EPPO ex-refinery wholesale: −17.2% in 1 month, +72.3% in 12 months; Skim milk powder (SMP) — EU wholesale price: +6.0% in 1 month, +66.9% in 12 months; PE plastic — Wongpanit buy-in price: +7.7% in 1 month, +64.7% in 12 months; Brent crude oil (spot): −22.8% in 1 month, +49.9% in 12 months; LNG, Japan (World Bank) — international proxy: +2.8% in 1 month, +49.4% in 12 months; Sea freight — US PPI, deep sea freight transportation: +2.9% in 1 month, +45.9% in 12 months; OCC — corrugated recyclable paper (US PPI): 0.0% in 1 month, +42.4% in 12 months; Thai retail diesel B7 (Bangkok): −4.8% in 1 month, +31.8% in 12 months"
+  },
+  {
+   "series": "ft",
+   "status": "kept",
+   "detail": "ERC Ft is set every four months; previous official value and date kept"
+  }
+ ]
+}

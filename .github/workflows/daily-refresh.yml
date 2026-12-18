@@ -1,0 +1,38 @@
+name: Daily commodity refresh
+
+on:
+  schedule:
+    - cron: "30 0 * * *"   # 07:30 Asia/Bangkok (UTC+7); GitHub may start scheduled runs late
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+concurrency:
+  group: daily-commodity-refresh
+  cancel-in-progress: false
+
+jobs:
+  refresh:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: main
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+      - name: Install parser libraries
+        run: pip install --quiet xlrd openpyxl
+      - name: Refresh public data
+        run: timeout 1800 python3 scripts/daily_refresh.py
+      - name: Commit and push if changed
+        run: |
+          if git diff --quiet -- docs/index.html && git diff --cached --quiet -- docs/index.html && [ -z "$(git status --porcelain -- docs/refresh_status.json)" ]; then
+            echo "No changes"; exit 0
+          fi
+          git add docs/index.html docs/refresh_status.json
+          git -c user.name=piyaster11 -c user.email=piyaster11@users.noreply.github.com commit -m "Daily refresh $(TZ=Asia/Bangkok date +'%d %b %Y')"
+          git pull --rebase origin main
+          git push origin HEAD:main
