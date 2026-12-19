@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-18 12:02",
+ "run_bangkok": "2026-12-19 12:31",
  "updated": [
   "alerts",
   "alum",
@@ -60,6 +60,7 @@
   "wp_ubc"
  ],
  "kept": {
+  "brent": "EIA fetch failed",
   "pine": "OAE fetch failed",
   "coco": "OAE fetch failed",
   "cassava": "OAE fetch failed",
@@ -69,32 +70,32 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 128.2 (14 closes to 18 Dec 2026); latest close 130.5 on 18 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 17.78 (14 closes to 18 Dec 2026); latest close 17.76 on 18 Dec 2026"
   },
   {
    "series": "brent",
-   "status": "note",
-   "detail": "FRED DCOILBRENTEU unavailable (fetch failed https://fred.stlouisfed.org/graph/fredgraph.csv?id=DCOILBRENTEU: curl rc=28 http=000 b'curl: (28) Operation timed out after 26002 milliseconds with 0 bytes received\\n'); used EIA RBRTE daily file instead"
+   "status": "kept",
+   "detail": "EIA/FRED monthly fetch failed: fetch failed https://www.eia.gov/dnav/pet/hist_xls/RBRTEd.xls: curl rc=0 http=403 b''"
   },
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 89.4 on 18 Dec 2026"
+   "detail": "latest ICE Brent close 90.6 on 18 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 41,483.93 (14 days to 18 Dec 2026); latest 41,150 on 18 Dec 2026"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 2,948.71 (14 days to 18 Dec 2026); latest 2,925 on 18 Dec 2026"
   },
   {
    "series": "fx",
@@ -104,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 33.96 (to 18 Dec 2026); latest 34.2 on 18 Dec 2026"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 36.692 (to 18 Dec 2026)"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 5.0832 (to 18 Dec 2026)"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 21.075 (to 18 Dec 2026)"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 22.213 (to 18 Dec 2026)"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 18.294 (to 18 Dec 2026)"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 5.697 (to 18 Dec 2026)"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 0.3671 (to 18 Dec 2026)"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 8.153 (to 18 Dec 2026)"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 1.846 (to 18 Dec 2026)"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 0.53 (to 18 Dec 2026)"
   },
   {
    "series": "wmp",
@@ -368,8 +369,8 @@
   },
   {
    "series": "diesel",
-   "status": "updated (latest)",
-   "detail": "checked, no change"
+   "status": "kept latest",
+   "detail": "EPPO daily price structure fetch failed: no daily price-structure file linked"
   },
   {
    "series": "ngv",
@@ -389,22 +390,22 @@
   {
    "series": "wp_ccA",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 3.5"
   },
   {
    "series": "wp_milk",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 5.5"
   },
   {
    "series": "wp_pet",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 9.0"
   },
   {
    "series": "wp_can",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 4.7"
   },
   {
    "series": "wp_ubc",
@@ -414,22 +415,22 @@
   {
    "series": "wp_pe",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 14.0"
   },
   {
    "series": "wp_pp",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest list 19 Dec 2026: 15.0"
   },
   {
    "series": "wongpanit",
    "status": "updated",
-   "detail": "checked list of 14 Dec 2026, no change"
+   "detail": "Brown cardboard, grade A (กระด: 3.90 -> 3.50; Brown cardboard, grade B: 3.70 -> 3.30; Beverage / milk cartons (กล่อง: 5.00 -> 5.50; Aluminium, cookware grade (อลู: 41.00 -> 17.00"
   },
   {
    "series": "news",
    "status": "updated",
-   "detail": "15 headlines, 5 Dec 2026 to 18 Dec 2026"
+   "detail": "14 headlines, 16 Dec 2026 to 19 Dec 2026"
   },
   {
    "series": "oni",
