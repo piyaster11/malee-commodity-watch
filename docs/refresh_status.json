@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-21 12:59",
+ "run_bangkok": "2026-12-22 13:54",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 129.1 (15 closes to 21 Dec 2026); latest close 139.65 on 21 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.77 (14 closes to 18 Dec 2026); latest close 17.75 on 18 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 17.76 (15 closes to 21 Dec 2026); latest close 17.56 on 21 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 90.24 on 21 Dec 2026"
+   "detail": "latest ICE Brent close 90.34 on 22 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 41,525 (15 days to 21 Dec 2026); latest 42,100 on 21 Dec 2026"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 2,945.13 (15 days to 21 Dec 2026); latest 2,895 on 21 Dec 2026"
   },
   {
    "series": "fx",
@@ -150,12 +150,12 @@
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 1.846 (to 21 Dec 2026)"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 0.5301 (to 21 Dec 2026)"
   },
   {
    "series": "wmp",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 21 Dec 2026"
+   "detail": "retail diesel 38.64 on 22 Dec 2026"
   },
   {
    "series": "ngv",
@@ -390,22 +390,22 @@
   {
    "series": "wp_ccA",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 3.5"
+   "detail": "latest list 22 Dec 2026: 3.3"
   },
   {
    "series": "wp_milk",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 5.5"
+   "detail": "latest list 22 Dec 2026: 4.0"
   },
   {
    "series": "wp_pet",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 9.0"
+   "detail": "latest list 22 Dec 2026: 9.0"
   },
   {
    "series": "wp_can",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 4.7"
+   "detail": "latest list 22 Dec 2026: 4.7"
   },
   {
    "series": "wp_ubc",
@@ -415,22 +415,22 @@
   {
    "series": "wp_pe",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 14.0"
+   "detail": "latest list 22 Dec 2026: 14.0"
   },
   {
    "series": "wp_pp",
    "status": "updated",
-   "detail": "latest list 21 Dec 2026: 15.0"
+   "detail": "latest list 22 Dec 2026: 15.0"
   },
   {
    "series": "wongpanit",
    "status": "updated",
-   "detail": "checked list of 21 Dec 2026, no change"
+   "detail": "Brown cardboard, grade A (กระด: 3.50 -> 3.30; Brown cardboard, grade B: 3.30 -> 3.10; Beverage / milk cartons (กล่อง: 5.50 -> 4.00"
   },
   {
    "series": "news",
    "status": "updated",
-   "detail": "14 headlines, 16 Dec 2026 to 21 Dec 2026"
+   "detail": "14 headlines, 16 Dec 2026 to 22 Dec 2026"
   },
   {
    "series": "oni",
