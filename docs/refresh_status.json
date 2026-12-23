@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-22 13:54",
+ "run_bangkok": "2026-12-23 13:21",
  "updated": [
   "alerts",
   "alum",
@@ -17,7 +17,6 @@
   "foa",
   "freight",
   "fx",
-  "idrthb",
   "inrthb",
   "jpythb",
   "kraft_board",
@@ -38,7 +37,6 @@
   "pe_film",
   "pear",
   "pet_bottles",
-  "phpthb",
   "pjc",
   "pp_resin",
   "pulp_ppi",
@@ -61,6 +59,8 @@
  ],
  "kept": {
   "brent": "EIA fetch failed",
+  "idrthb": "ECB fetch failed",
+  "phpthb": "ECB fetch failed",
   "pine": "OAE fetch failed",
   "coco": "OAE fetch failed",
   "cassava": "OAE fetch failed",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 129.1 (15 closes to 21 Dec 2026); latest close 139.65 on 21 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 129.3 (16 closes to 22 Dec 2026); latest close 132.75 on 22 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.76 (15 closes to 21 Dec 2026); latest close 17.56 on 21 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 17.74 (16 closes to 22 Dec 2026); latest close 17.42 on 22 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 90.34 on 22 Dec 2026"
+   "detail": "latest ICE Brent close 92.9 on 23 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 41,525 (15 days to 21 Dec 2026); latest 42,100 on 21 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 41,518.75 (16 days to 22 Dec 2026); latest 41,425 on 22 Dec 2026"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 2,945.13 (15 days to 21 Dec 2026); latest 2,895 on 21 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 2,934.81 (16 days to 22 Dec 2026); latest 2,780 on 22 Dec 2026"
   },
   {
    "series": "fx",
@@ -105,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 33.982 (to 22 Dec 2026); latest 34.1 on 22 Dec 2026"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 36.67 (to 22 Dec 2026)"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 5.0841 (to 22 Dec 2026)"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 21.08 (to 22 Dec 2026)"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 22.205 (to 22 Dec 2026)"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 18.3 (to 22 Dec 2026)"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 5.695 (to 22 Dec 2026)"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 0.3673 (to 22 Dec 2026)"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 8.154 (to 22 Dec 2026)"
   },
   {
    "series": "idrthb",
-   "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 1.846 (to 21 Dec 2026)"
+   "status": "kept",
+   "detail": "ECB fetch failed: fetch failed https://data-api.ecb.europa.eu/service/data/EXR/D.USD+THB+BRL+CNY+JPY+AUD+NZD+INR+MYR+IDR+PHP.EUR.SP00.A?startPeriod=2026-11-01&format=csvdata: curl rc=28 http=000 b'curl: (28) Operation timed out after 26002 milliseconds with 0 bytes received\\n'"
   },
   {
    "series": "phpthb",
-   "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.5301 (to 21 Dec 2026)"
+   "status": "kept",
+   "detail": "ECB fetch failed: fetch failed https://data-api.ecb.europa.eu/service/data/EXR/D.USD+THB+BRL+CNY+JPY+AUD+NZD+INR+MYR+IDR+PHP.EUR.SP00.A?startPeriod=2026-11-01&format=csvdata: curl rc=28 http=000 b'curl: (28) Operation timed out after 26002 milliseconds with 0 bytes received\\n'"
   },
   {
    "series": "wmp",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 22 Dec 2026"
+   "detail": "retail diesel 38.64 on 23 Dec 2026"
   },
   {
    "series": "ngv",
@@ -390,22 +390,22 @@
   {
    "series": "wp_ccA",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 3.3"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_milk",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 4.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pet",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 9.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_can",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 4.7"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_ubc",
@@ -415,22 +415,22 @@
   {
    "series": "wp_pe",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 14.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pp",
    "status": "updated",
-   "detail": "latest list 22 Dec 2026: 15.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wongpanit",
    "status": "updated",
-   "detail": "Brown cardboard, grade A (กระด: 3.50 -> 3.30; Brown cardboard, grade B: 3.30 -> 3.10; Beverage / milk cartons (กล่อง: 5.50 -> 4.00"
+   "detail": "checked list of 22 Dec 2026, no change"
   },
   {
    "series": "news",
    "status": "updated",
-   "detail": "14 headlines, 16 Dec 2026 to 22 Dec 2026"
+   "detail": "14 headlines, 16 Dec 2026 to 23 Dec 2026"
   },
   {
    "series": "oni",
