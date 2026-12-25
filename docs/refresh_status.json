@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-24 13:31",
+ "run_bangkok": "2026-12-25 13:39",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 129.5 (17 closes to 23 Dec 2026); latest close 133.0 on 23 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 129.5 (18 closes to 24 Dec 2026); latest close 129.0 on 24 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.74 (17 closes to 23 Dec 2026); latest close 17.67 on 23 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 17.72 (18 closes to 24 Dec 2026); latest close 17.48 on 24 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 89.51 on 24 Dec 2026"
+   "detail": "latest ICE Brent close 90.59 on 24 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 41,523.53 (17 days to 23 Dec 2026); latest 41,600 on 23 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 2,925.12 (17 days to 23 Dec 2026); latest 2,770 on 23 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "fx",
@@ -105,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 33.985 (to 23 Dec 2026); latest 34.04 on 23 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 33.981 (to 24 Dec 2026); latest 33.91 on 24 Dec 2026"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 36.651 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 36.63 (to 24 Dec 2026)"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.0838 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.0834 (to 24 Dec 2026)"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 21.078 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 21.07 (to 24 Dec 2026)"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 22.2 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 22.194 (to 24 Dec 2026)"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 18.299 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 18.298 (to 24 Dec 2026)"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.692 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.69 (to 24 Dec 2026)"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.3672 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.3671 (to 24 Dec 2026)"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 8.155 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 8.155 (to 24 Dec 2026)"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 1.847 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 1.846 (to 24 Dec 2026)"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.5301 (to 23 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.5301 (to 24 Dec 2026)"
   },
   {
    "series": "wmp",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 24 Dec 2026"
+   "detail": "retail diesel 38.64 on 25 Dec 2026"
   },
   {
    "series": "ngv",
@@ -430,7 +430,7 @@
   {
    "series": "news",
    "status": "updated",
-   "detail": "15 headlines, 15 Dec 2026 to 24 Dec 2026"
+   "detail": "14 headlines, 15 Dec 2026 to 25 Dec 2026"
   },
   {
    "series": "oni",
