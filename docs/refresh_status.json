@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-27 13:12",
+ "run_bangkok": "2026-12-28 14:07",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "Dec 2026 month-to-date avg 129.4 (18 closes to 24 Dec 2026); latest close 128.0 on 24 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest close 17.5 on 24 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,7 +85,7 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "checked, no change"
+   "detail": "latest ICE Brent close 90.81 on 28 Dec 2026"
   },
   {
    "series": "tin",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "checked, no change"
+   "detail": "retail diesel 38.64 on 28 Dec 2026"
   },
   {
    "series": "ngv",
@@ -429,8 +429,13 @@
   },
   {
    "series": "news",
+   "status": "note",
+   "detail": "Google News query failed (Fruits): fetch failed https://news.google.com/rss/search?q=%E0%B8%A3%E0%B8%B2%E0%B8%84%E0%B8%B2%E0%B8%A1%E0%B8%B0%E0%B8%9E%E0%B8%A3%E0%B9%89%E0%B8%B2%E0%B8%A7+%E0%B8%AA%E0%B8%B1%E0%B8%9A%E0%B8%9B%E0%B8%B0%E0%B8%A3%E0%B8%94+%E0%B8%AA%E0%B8%A8%E0%B8%81.+when%3A21d&hl=th&gl=TH&ceid=TH%3Ath: curl rc=0 http=429 b''"
+  },
+  {
+   "series": "news",
    "status": "updated",
-   "detail": "14 headlines, 15 Dec 2026 to 27 Dec 2026"
+   "detail": "14 headlines, 15 Dec 2026 to 28 Dec 2026"
   },
   {
    "series": "oni",
