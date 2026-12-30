@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-29 14:30",
+ "run_bangkok": "2026-12-30 13:56",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 129.4 (19 closes to 28 Dec 2026); latest close 129.75 on 28 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 129.7 (20 closes to 29 Dec 2026); latest close 135.3 on 29 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.69 (19 closes to 28 Dec 2026); latest close 17.09 on 28 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 17.66 (20 closes to 29 Dec 2026); latest close 17.17 on 29 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 90.95 on 29 Dec 2026"
+   "detail": "latest ICE Brent close 88.22 on 30 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 41,522.5 (18 days to 24 Dec 2026); latest 41,505 on 24 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 41,445 (19 days to 29 Dec 2026); latest 40,050 on 29 Dec 2026"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 2,910.22 (18 days to 24 Dec 2026); latest 2,657 on 24 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 2,891.79 (19 days to 29 Dec 2026); latest 2,560 on 29 Dec 2026"
   },
   {
    "series": "fx",
@@ -105,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 33.984 (to 28 Dec 2026); latest 34.04 on 28 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 33.984 (to 29 Dec 2026); latest 33.97 on 29 Dec 2026"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 36.615 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 36.595 (to 29 Dec 2026)"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.0839 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.0843 (to 29 Dec 2026)"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 21.063 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 21.054 (to 29 Dec 2026)"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 22.191 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 22.186 (to 29 Dec 2026)"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 18.298 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 18.295 (to 29 Dec 2026)"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.689 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.689 (to 29 Dec 2026)"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.3669 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.3667 (to 29 Dec 2026)"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 8.155 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 8.156 (to 29 Dec 2026)"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 1.846 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 1.846 (to 29 Dec 2026)"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.53 (to 28 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.5299 (to 29 Dec 2026)"
   },
   {
    "series": "wmp",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 29 Dec 2026"
+   "detail": "retail diesel 38.64 on 30 Dec 2026"
   },
   {
    "series": "ngv",
@@ -390,22 +390,22 @@
   {
    "series": "wp_ccA",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 3.3"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_milk",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 4.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pet",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 9.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_can",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 4.5"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_ubc",
@@ -415,22 +415,22 @@
   {
    "series": "wp_pe",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 14.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wp_pp",
    "status": "updated",
-   "detail": "latest list 29 Dec 2026: 15.0"
+   "detail": "checked, no change"
   },
   {
    "series": "wongpanit",
    "status": "updated",
-   "detail": "Tin cans (กระป๋อง): 4.70 -> 4.50"
+   "detail": "checked list of 29 Dec 2026, no change"
   },
   {
    "series": "news",
    "status": "updated",
-   "detail": "14 headlines, 15 Dec 2026 to 29 Dec 2026"
+   "detail": "11 headlines, 16 Dec 2026 to 30 Dec 2026"
   },
   {
    "series": "oni",
