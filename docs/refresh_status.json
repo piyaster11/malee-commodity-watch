@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2026-12-30 13:56",
+ "run_bangkok": "2026-12-31 13:58",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 129.7 (20 closes to 29 Dec 2026); latest close 135.3 on 29 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 129.6 (21 closes to 30 Dec 2026); latest close 127.75 on 30 Dec 2026"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 17.66 (20 closes to 29 Dec 2026); latest close 17.17 on 29 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 17.63 (21 closes to 30 Dec 2026); latest close 16.97 on 30 Dec 2026"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 88.22 on 30 Dec 2026"
+   "detail": "latest ICE Brent close 87.84 on 31 Dec 2026"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 41,445 (19 days to 29 Dec 2026); latest 40,050 on 29 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 41,337.5 (20 days to 30 Dec 2026); latest 39,295 on 30 Dec 2026"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 2,891.79 (19 days to 29 Dec 2026); latest 2,560 on 29 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 2,874.1 (20 days to 30 Dec 2026); latest 2,538 on 30 Dec 2026"
   },
   {
    "series": "fx",
@@ -105,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 33.984 (to 29 Dec 2026); latest 33.97 on 29 Dec 2026"
+   "detail": "Dec 2026 month-to-date avg 33.985 (to 30 Dec 2026); latest 34.0 on 30 Dec 2026"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 36.595 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 36.568 (to 30 Dec 2026)"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.0843 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.0853 (to 30 Dec 2026)"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 21.054 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 21.047 (to 30 Dec 2026)"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 22.186 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 22.178 (to 30 Dec 2026)"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 18.295 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 18.29 (to 30 Dec 2026)"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 5.689 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 5.688 (to 30 Dec 2026)"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.3667 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.3666 (to 30 Dec 2026)"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 8.156 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 8.156 (to 30 Dec 2026)"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 1.846 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 1.846 (to 30 Dec 2026)"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "Dec 2026 month-to-date avg 0.5299 (to 29 Dec 2026)"
+   "detail": "Dec 2026 month-to-date avg 0.5299 (to 30 Dec 2026)"
   },
   {
    "series": "wmp",
@@ -370,7 +370,7 @@
   {
    "series": "diesel",
    "status": "updated (latest)",
-   "detail": "retail diesel 38.64 on 30 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "ngv",
@@ -430,7 +430,7 @@
   {
    "series": "news",
    "status": "updated",
-   "detail": "11 headlines, 16 Dec 2026 to 30 Dec 2026"
+   "detail": "14 headlines, 17 Dec 2026 to 31 Dec 2026"
   },
   {
    "series": "oni",
