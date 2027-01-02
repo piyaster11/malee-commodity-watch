@@ -1,5 +1,5 @@
 {
- "run_bangkok": "2027-01-01 14:24",
+ "run_bangkok": "2027-01-02 13:53",
  "updated": [
   "alerts",
   "alum",
@@ -70,12 +70,12 @@
   {
    "series": "orange",
    "status": "updated",
-   "detail": "Dec 2026 avg 128.9 (21 closes); latest close 117.3 on 31 Dec 2026"
+   "detail": "Dec 2026 avg 128.6 (20 closes)"
   },
   {
    "series": "sugar",
    "status": "updated",
-   "detail": "Dec 2026 avg 17.57 (21 closes); latest close 17.0 on 31 Dec 2026"
+   "detail": "Dec 2026 avg 17.54 (20 closes)"
   },
   {
    "series": "brent",
@@ -85,17 +85,17 @@
   {
    "series": "brent",
    "status": "updated",
-   "detail": "latest ICE Brent close 90.15 on 31 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "tin",
    "status": "updated",
-   "detail": "Dec 2026 avg 41,233.33; latest 39,150 on 31 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "alum",
    "status": "updated",
-   "detail": "Dec 2026 avg 2,855.57; latest 2,485 on 31 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "fx",
@@ -105,57 +105,57 @@
   {
    "series": "fx",
    "status": "updated",
-   "detail": "Dec 2026 avg 33.989; latest 34.09 on 31 Dec 2026"
+   "detail": "checked, no change"
   },
   {
    "series": "eurthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 36.546; latest full month Dec 2026 36.546"
+   "detail": "checked, no change"
   },
   {
    "series": "cnythb",
    "status": "updated",
-   "detail": "Dec 2026 avg 5.0865; latest full month Dec 2026 5.0865"
+   "detail": "checked, no change"
   },
   {
    "series": "jpythb",
    "status": "updated",
-   "detail": "Dec 2026 avg 21.044; latest full month Dec 2026 21.044"
+   "detail": "checked, no change"
   },
   {
    "series": "audthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 22.174; latest full month Dec 2026 22.174"
+   "detail": "checked, no change"
   },
   {
    "series": "nzdthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 18.286; latest full month Dec 2026 18.286"
+   "detail": "checked, no change"
   },
   {
    "series": "brlusd",
    "status": "updated",
-   "detail": "Dec 2026 avg 5.689; latest full month Dec 2026 5.689"
+   "detail": "checked, no change"
   },
   {
    "series": "inrthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 0.3665; latest full month Dec 2026 0.3665"
+   "detail": "checked, no change"
   },
   {
    "series": "myrthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 8.156; latest full month Dec 2026 8.156"
+   "detail": "checked, no change"
   },
   {
    "series": "idrthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 1.845; latest full month Dec 2026 1.845"
+   "detail": "checked, no change"
   },
   {
    "series": "phpthb",
    "status": "updated",
-   "detail": "Dec 2026 avg 0.5299; latest full month Dec 2026 0.5299"
+   "detail": "checked, no change"
   },
   {
    "series": "wmp",
@@ -430,7 +430,7 @@
   {
    "series": "news",
    "status": "updated",
-   "detail": "14 headlines, 29 Dec 2026 to 1 Jan 2027"
+   "detail": "14 headlines, 29 Dec 2026 to 2 Jan 2027"
   },
   {
    "series": "oni",
